@@ -41,6 +41,13 @@ AxisType enumerator:
     * Custom = 4
     * Chain = 5
 
+    ```python
+    axis = AdvancedControls.GetAxis("example controller axis")
+    if axis.Type = AxisType.Controller:
+        print "This is a controller axis."
+        print axis.OffsetX
+    ```
+
 ### ControllerAxis class
 InputAxis derived class for controller based axes.
 
