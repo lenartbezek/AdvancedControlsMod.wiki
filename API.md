@@ -8,7 +8,7 @@ Returns the number of created input axes.
         AdvancedControls.GetNumAxes()
 
 * **_[InputAxis](https://github.com/lench4991/AdvancedControlsMod/wiki/API/_edit#inputaxis-class)_ GetAxis(_int_ i)**  
-Returns reference to an axis at index `i` in a alphabetically ordered list. Returns None if out of range.
+Returns reference to an axis at index `i` in an alphabetically ordered list. Returns None if out of range.
 
         axis = AdvancedControls.GetAxis(0)
         print axis.OutputValue
