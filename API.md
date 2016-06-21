@@ -156,7 +156,7 @@ Creates and returns a new button, mapped to a keyboard key.
     ```python
     axis = AdvancedControls.GetAxis("example standard axis")
     if axis.Type == AxisType.Standard or axis.Type == AxisType.Inertial:
-    axis.PositiveBind = CreateButtonFromKeyCode(KeyCode.X)
+        axis.PositiveBind = CreateButtonFromKeyCode(KeyCode.X)
     ```
 
 ### Button interface
