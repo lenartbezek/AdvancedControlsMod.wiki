@@ -43,9 +43,8 @@ AxisType enumerator:
 
     ```python
     axis = AdvancedControls.GetAxis("example controller axis")
-    if axis.Type = AxisType.Controller:
+    if axis.Type == AxisType.Controller:
         print "This is a controller axis."
-        print axis.OffsetX
     ```
 
 ### ControllerAxis class
