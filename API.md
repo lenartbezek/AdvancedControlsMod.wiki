@@ -153,8 +153,11 @@ Disables this controller and clears up it's SDL handle. Called automatically on 
 * **_[Button](#button-interface)_ CreateButtonFromKeycode(UnityEngine.KeyCode key)**  
 Creates and returns a new button, mapped to a keyboard key.
 
-        axis = AdvancedControls.GetAxis("example standard axis")
-        if axis.Type == 
+    ```python
+    axis = AdvancedControls.GetAxis("example standard axis")
+    if axis.Type == AxisType.Standard or axis.Type == AxisType.Inertial:
+    axis.PositiveBind = CreateButtonFromKeyCode(KeyCode.X)
+    ```
 
 ### Button interface
 Button interface that joystick buttons, hats and keyboard keys implement.
