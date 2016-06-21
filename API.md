@@ -1,33 +1,135 @@
 This page documents the API exposed to Python script and other mods.
 
-## Axes
+# Axes
 
 * **_int_ GetNumAxes()**  
 Returns the number of created input axes.
 
         AdvancedControls.GetNumAxes()
 
-* **_InputAxis_ GetAxis(int i)**  
+* **_InputAxis_ GetAxis(_int_ i)**  
 Returns reference to an axis at index `i` in a alphabetically ordered list. Returns None if out of range.
 
         axis = AdvancedControls.GetAxis(0)
         print axis.OutputValue
 
-* **_InputAxis_ GetAxis(string name)**  
+* **_InputAxis_ GetAxis(_string_ name)**  
 Returns reference to an axis with given name. Returns None if such axis is not found.
 
         axis = AdvancedControls.GetAxis(0)
         print axis.OutputValue
 
-## Controllers
+### InputAxis class
+Base axis class.
+
+* **_string_ Name**  
+Name of the axis.
+* **_float_ InputValue**  
+Raw axis input value.
+* **_float_ OutputValue**  
+Processed axis output value.
+* **_bool_ Connected**  
+Is associated controller connected. Always True if axis is not of controller type.
+* **_bool_ Saveable**  
+Is axis ready to be saved.
+* **_AxisType_ Type**  
+Type of the axis.  
+AxisType enumerator:
+    * Controller = 1
+    * Inertial = 2
+    * Standard = 3
+    * Custom = 4
+    * Chain = 5
+
+### ControllerAxis class
+InputAxis derived class for controller based axes.
+
+* **_float_ Sensitivity**   
+* **_float_ Curvature**  
+* **_float_ Deadzone**  
+* **_float_ OffsetX**  
+* **_float_ OffsetY**  
+* **_bool_ Invert**  
+* **_bool_ Smooth**  
+* **_int_ Axis**  
+Index of the controller axis.
+* **_Guid_ GUID**  
+GUID of the associated controller.
+* **_float_ Process(float input)**  
+Returns axis value for given input.
+
+### StandardAxis and InertialAxis class
+Two key classes derived from the InputAxis.
+
+* **_float_ Gravity**  
+* **_float_ Sensitivity**  
+* **_bool_ Snap**  
+* **_bool_ Invert**  
+* **_Button_ PositiveBind**  
+* **_Button_ NegativeBind**  
+
+### CustomAxis class
+Custom Python axis class. Inherits from InputAxis.
+
+* **_string_ InitialisationCode**  
+* **_string_ UpdateCode**  
+* **_bool_ GlobalScope**  
+
+### ChainAxis class
+Chain axis class. Inherits from InputAxis.
+
+* **_string_ SubAxis1**  
+Name of the axis linked on the left.
+* **_string_ SubAxis2**  
+Name of the axis linked on the right.
+* **_ChainMethod_ Method**  
+Method of combining axes.  
+ChainMethod enumerator:
+    * Sum = 0
+    * Subtract = 1
+    * Average = 2
+    * Multiply = 3
+    * Maximum = 4
+    * Minimum = 5
+
+# Controllers
 
 * **_int_ GetNumControllers()**  
 Returns the number of currenctly connected joysticks or controllers.
 
         AdvancedControls.GetNumControllers()
 
-* **_Controller_ GetController(int i)**  
+* **_Controller_ GetController(_int_ i)**  
 Returns reference to a controller at index `i` in a list, ordered by the order devices were connected. Returns None if index is out of range.
 
-* **_Controller_ GetController(string guid)**  
+* **_Controller_ GetController(_string_ guid)**  
 Returns reference to a controller with given GUID. Returns None if no such controller is found.
+
+### Controller class
+
+* **_int_ Index**  
+* **_string_ Name**  
+* **_Guid_ GUID**  
+* **_bool_ Connected**  
+* **_bool_ IsGameController**  
+* **_int_ NumAxes**  
+* **_int_ NumBalls**  
+* **_int_ NumHats**  
+* **_int_ NumButtons**  
+* **_List<string>_ AxisNames**  
+* **_List<string>_ BallNames**  
+* **_List<string>_ HatNames**  
+* **_List<string>_ ButtonNames**  
+
+* **_List<Button>_ Buttons**  
+List of all buttons on this joystick. Includes all four states of each hat.
+The count of these buttons is `NumButtons + 4 * NumHats`.
+
+* **_float_ GetAxis(int i)**  
+Returns the raw value of the `ith` axis in range from -1 to 1.
+
+* **_float_ GetAxisSmooth(int i)**  
+Returns the smoothed value of the `ith` axis in range from -1 to 1.
+
+* **_void_ Dispose()**  
+Disables this controller and clears up it's SDL handle. Called automatically on disconnect.
