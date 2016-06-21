@@ -7,13 +7,13 @@ Returns the number of created input axes.
 
         AdvancedControls.GetNumAxes()
 
-* **_[InputAxis](https://github.com/lench4991/AdvancedControlsMod/wiki/API/_edit#inputaxis-class)_ GetAxis(_int_ i)**  
+* **_[InputAxis](https://github.com/lench4991/AdvancedControlsMod/wiki/API/#inputaxis-class)_ GetAxis(_int_ i)**  
 Returns reference to an axis at index `i` in an alphabetically ordered list. Returns None if out of range.
 
         axis = AdvancedControls.GetAxis(0)
         print axis.OutputValue
 
-* **_[InputAxis](https://github.com/lench4991/AdvancedControlsMod/wiki/API/_edit#inputaxis-class)_ GetAxis(_string_ name)**  
+* **_[InputAxis](https://github.com/lench4991/AdvancedControlsMod/wiki/API/#inputaxis-class)_ GetAxis(_string_ name)**  
 Returns reference to an axis with given name. Returns None if such axis is not found.
 
         axis = AdvancedControls.GetAxis(0)
@@ -99,10 +99,10 @@ Returns the number of currenctly connected joysticks or controllers.
 
         AdvancedControls.GetNumControllers()
 
-* **_[Controller](https://github.com/lench4991/AdvancedControlsMod/wiki/API/_edit#controller-class)_ GetController(_int_ i)**  
+* **_[Controller](https://github.com/lench4991/AdvancedControlsMod/wiki/API/#controller-class)_ GetController(_int_ i)**  
 Returns reference to a controller at index `i` in a list, ordered by the order devices were connected. Returns None if index is out of range.
 
-* **_[Controller](https://github.com/lench4991/AdvancedControlsMod/wiki/API/_edit#controller-class)_ GetController(_string_ guid)**  
+* **_[Controller](https://github.com/lench4991/AdvancedControlsMod/wiki/API/#controller-class)_ GetController(_string_ guid)**  
 Returns reference to a controller with given GUID. Returns None if no such controller is found.
 
 ### Controller class
