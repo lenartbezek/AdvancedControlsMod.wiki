@@ -102,8 +102,16 @@ Returns the number of currenctly connected joysticks or controllers.
 * **_[Controller](#controller-class)_ GetController(_int_ i)**  
 Returns reference to a controller at index `i` in a list, ordered by the order devices were connected. Returns None if index is out of range.
 
+        controller = AdvancedControls.GetController(0)
+        if controller:
+            print controller.Name
+
 * **_[Controller](#controller-class)_ GetController(_string_ guid)**  
 Returns reference to a controller with given GUID. Returns None if no such controller is found.
+
+        controller = AdvancedControls.GetController("3001047d-0000-0000-0000-504944564944")
+        if controller:
+            print controller.Name
 
 ### Controller class
 
@@ -138,6 +146,9 @@ Disables this controller and clears up it's SDL handle. Called automatically on 
 
 * **_[Button](#button-interface)_ CreateButtonFromKeycode(UnityEngine.KeyCode key)**  
 Creates and returns a new button, mapped to a keyboard key.
+
+        axis = AdvancedControls.GetAxis("example standard axis")
+        if axis.Type == 
 
 ### Button interface
 Button interface that joystick buttons, hats and keyboard keys implement.
