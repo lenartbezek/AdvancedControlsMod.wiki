@@ -65,8 +65,8 @@ Two key classes derived from the InputAxis.
 * **_float_ Sensitivity**  
 * **_bool_ Snap**  
 * **_bool_ Invert**  
-* **_Button_ PositiveBind**  
-* **_Button_ NegativeBind**  
+* **_[Button](#button-interface)_ PositiveBind**  
+* **_[Button](#button-interface)_ NegativeBind**  
 
 ### CustomAxis class
 Custom Python axis class. Inherits from InputAxis.
@@ -133,6 +133,11 @@ Returns the smoothed value of the `ith` axis in range from -1 to 1.
 
 * **_void_ Dispose()**  
 Disables this controller and clears up it's SDL handle. Called automatically on disconnect.
+
+# Buttons
+
+* **_[Button](#button-interface)_ CreateButtonFromKeycode(UnityEngine.KeyCode key)**  
+Creates and returns a new button, mapped to a keyboard key.
 
 ### Button interface
 Button interface that joystick buttons, hats and keyboard keys implement.
