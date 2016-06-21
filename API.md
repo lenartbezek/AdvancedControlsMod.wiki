@@ -7,13 +7,13 @@ Returns the number of created input axes.
 
         AdvancedControls.GetNumAxes()
 
-* **_InputAxis_ GetAxis(_int_ i)**  
+* **_[InputAxis](https://github.com/lench4991/AdvancedControlsMod/wiki/API/_edit#inputaxis-class)_ GetAxis(_int_ i)**  
 Returns reference to an axis at index `i` in a alphabetically ordered list. Returns None if out of range.
 
         axis = AdvancedControls.GetAxis(0)
         print axis.OutputValue
 
-* **_InputAxis_ GetAxis(_string_ name)**  
+* **_[InputAxis](https://github.com/lench4991/AdvancedControlsMod/wiki/API/_edit#inputaxis-class)_ GetAxis(_string_ name)**  
 Returns reference to an axis with given name. Returns None if such axis is not found.
 
         axis = AdvancedControls.GetAxis(0)
@@ -99,10 +99,10 @@ Returns the number of currenctly connected joysticks or controllers.
 
         AdvancedControls.GetNumControllers()
 
-* **_Controller_ GetController(_int_ i)**  
+* **_[Controller](https://github.com/lench4991/AdvancedControlsMod/wiki/API/_edit#controller-class)_ GetController(_int_ i)**  
 Returns reference to a controller at index `i` in a list, ordered by the order devices were connected. Returns None if index is out of range.
 
-* **_Controller_ GetController(_string_ guid)**  
+* **_[Controller](https://github.com/lench4991/AdvancedControlsMod/wiki/API/_edit#controller-class)_ GetController(_string_ guid)**  
 Returns reference to a controller with given GUID. Returns None if no such controller is found.
 
 ### Controller class
@@ -116,12 +116,12 @@ Returns reference to a controller with given GUID. Returns None if no such contr
 * **_int_ NumBalls**  
 * **_int_ NumHats**  
 * **_int_ NumButtons**  
-* **_List<string>_ AxisNames**  
-* **_List<string>_ BallNames**  
-* **_List<string>_ HatNames**  
-* **_List<string>_ ButtonNames**  
+* **_List\<string\>_ AxisNames**  
+* **_List\<string\>_ BallNames**  
+* **_List\<string\>_ HatNames**  
+* **_List\<string\>_ ButtonNames**  
 
-* **_List<Button>_ Buttons**  
+* **_List\<[Button](https://github.com/lench4991/AdvancedControlsMod/wiki/API/_edit#button-interface)\>_ Buttons**  
 List of all buttons on this joystick. Includes all four states of each hat.
 The count of these buttons is `NumButtons + 4 * NumHats`.
 
@@ -133,3 +133,21 @@ Returns the smoothed value of the `ith` axis in range from -1 to 1.
 
 * **_void_ Dispose()**  
 Disables this controller and clears up it's SDL handle. Called automatically on disconnect.
+
+### Button interface
+Button interface that joystick buttons, hats and keyboard keys implement.
+
+* **_string_ ID**  
+Button identifier string used for saving and loading. Holds information about type, device, index and state.
+* **_bool_ IsDown**  
+Is button currently held down.
+* **_bool_ Pressed**  
+Has button been pressed on this frame.
+* **_bool_ Released**  
+Has button been released on this frame.
+* **_float_ Value**  
+Button value. Normally 1 or 0.
+* **_string_ Name**  
+Name of the button.
+* **_bool_ Connected**  
+Is the associated controller connected.
