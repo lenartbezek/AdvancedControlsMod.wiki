@@ -16,7 +16,7 @@ Returns reference to an axis at index `i` in an alphabetically ordered list. Ret
 * **_[InputAxis](#inputaxis-class)_ GetAxis(_string_ name)**  
 Returns reference to an axis with given name. Returns None if such axis is not found.
 
-        axis = AdvancedControls.GetAxis(0)
+        axis = AdvancedControls.GetAxis("some axis")
         print axis.OutputValue
 
 ### InputAxis class
