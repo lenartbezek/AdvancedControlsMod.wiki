@@ -1,0 +1,29 @@
+[**API**](https://github.com/lench4991/AdvancedControlsMod/wiki/API)  
+API exposed to Python scripts, custom axes and other mods.
+
+[**Sharing concepts**](https://github.com/lench4991/AdvancedControlsMod/wiki/Sharing)  
+Concepts behind the mod design and machine sharing.
+
+[**Controller axis**](https://github.com/lench4991/AdvancedControlsMod/wiki/Controller-Axis)  
+Help regarding controller axis.
+
+[**Key axes**](https://github.com/lench4991/AdvancedControlsMod/wiki/Key-Axes)  
+Inertial and standard axes.
+
+[**Chain axis**](https://github.com/lench4991/AdvancedControlsMod/wiki/Chain-Axis)  
+Chaining axes for complex input configurations.
+
+[**Custom axis**](https://github.com/lench4991/AdvancedControlsMod/wiki/Custom-Axis)  
+Custom axes for everything else.
+
+***
+
+Fueled by coffee
+
+[![ko-fi button](http://puu.sh/pEkaH/ca43ef8931.png)](http://ko-fi.com/A84147C)
+
+***
+
+Latest release
+
+ [![GitHub release](https://img.shields.io/badge/download-v2.0.3-green.svg)](https://github.com/lench4991/LenchScripterMod/releases/latest)
