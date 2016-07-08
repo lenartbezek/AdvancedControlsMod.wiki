@@ -18,4 +18,12 @@ Another example that takes the value of an existing axis and returns it's absolu
 
 **Tips:**  
 * You can access blocks with [`Besiege.GetBlock(...)`](https://github.com/lench4991/LenchScripterMod/wiki/Functions#blocks) and use them to automate your tasks, for example to automatically extend or retract landing gear when at a certain altitude.
+* Use [`UnityEngine.Input`](https://docs.unity3d.com/ScriptReference/Input.html) to listen for key presses. For example:  
+
+    ```python
+    if Input.GetKey(KeyCode.LeftArrow):
+        # do something if left arrow is down
+    else:
+        # do something else otherwise
+    ```
 * You can change axis tuning through [AdvancedControls API](https://github.com/lench4991/AdvancedControlsMod/wiki/API) if you need to. Use this with caution.
