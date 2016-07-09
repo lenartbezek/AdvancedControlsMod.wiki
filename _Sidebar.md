@@ -1,7 +1,7 @@
 [**API**](https://github.com/lench4991/AdvancedControlsMod/wiki/API)  
 API exposed to Python scripts, custom axes and other mods.
 
-[**Sharing concepts**](https://github.com/lench4991/AdvancedControlsMod/wiki/Sharing)  
+[**Sharing**](https://github.com/lench4991/AdvancedControlsMod/wiki/Sharing)  
 Concepts behind the mod design and machine sharing.
 
 [**Controller axis**](https://github.com/lench4991/AdvancedControlsMod/wiki/Controller-Axis)  
