@@ -1,4 +1,4 @@
-This page documents the API exposed to Python script and other mods.
+This page documents the API exposed to Python script and other mods. Enables you to access connected controllers, their buttons and all defined input axes.
 
 # Axes
 
