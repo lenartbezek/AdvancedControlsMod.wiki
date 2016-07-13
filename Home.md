@@ -7,3 +7,4 @@ Welcome to the Advanced Controls Mod wiki!
 * [Key axes](https://github.com/lench4991/AdvancedControlsMod/wiki/Key-Axes)
 * [Chain axis](https://github.com/lench4991/AdvancedControlsMod/wiki/Chain-Axis)
 * [Custom axis](https://github.com/lench4991/AdvancedControlsMod/wiki/Custom-Axis)
+* [Console commands](https://github.com/lench4991/AdvancedControlsMod/wiki/Console-commands)
