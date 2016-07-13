@@ -6,5 +6,8 @@ Tuning is done by dragging the graph to set the offset and adjusting the sliders
 
 Controller axes are bound to specific devices. Input from different controllers is completely separate and will require you to define new axes for new devices.
 
+Is your controller not recognized properly? Are axis or button names incorrect?
+Submit your controller mappings here: http://goo.gl/forms/xoFDYdI4exNNWGVt2
+
 **Tips:**
 * Slider text fields can be edited by typing in a value.
