@@ -1,6 +1,6 @@
 With Custom Axis, you can program your own axes with Python.
 
-This axis requires full installation of [Lench Scripter Mod](http://forum.spiderlinggames.co.uk/index.php?threads/lench-scripter-mod-v2-0-3-besiege-v0-3.3003/) as it uses it's Python engine. All of the mod's functionality is also supported through ACM custom axes.
+This axis requires full installation of [Lench Scripter Mod](http://forum.spiderlinggames.co.uk/index.php?threads/lench-scripter-mod-v2-0-3-besiege-v0-3.3003/) as it uses it's Python engine. Read it's documentation [here](https://github.com/lench4991/LenchScripterMod/wiki). All of the mod's functionality is also supported through ACM custom axes.
 
 * **Initalisation code** gets run once when the axis code starts. In here, you should import modules, define variables and get references to other axes, controllers or blocks.
 
