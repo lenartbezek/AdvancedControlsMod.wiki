@@ -16,7 +16,7 @@ Chaining axes for complex input configurations.
 [**Custom axis**](https://github.com/lench4991/AdvancedControlsMod/wiki/Custom-Axis)  
 Custom axes for everything else.
 
-[**Console commands**](https://github.com/lench4991/AdvancedControlsMod/wiki/Console-commands)
+[**Console commands**](https://github.com/lench4991/AdvancedControlsMod/wiki/Console-commands)  
 Mod configuration console commands.
 
 ***
