@@ -11,6 +11,6 @@
 | Flying block | **FLYING SPEED** slider control:<br>Controls the rotation speed (thrust). Positive values only. |
 | Water cannon | **POWER** slider control:<br>Controls the water cannon power. Positive values only. Water animation only changes when the cannon activates. |
 | Rocket | **THRUST** slider control:<br>Controls the rocket thrust. Positive values only. <br>**FLIGHT DURATION** slider control:<br>Controls the rocket's flight duration. Setting it below current flight time will explode the rocket.<br> **EXPLOSIVE CHARGE** slider control:<br>Controls the rocket's explosive charge. Positive values only. |
-| Baloon | **BUOYANCY** slider control:<br>Controls the baloon buoyancy. Positive values only. |
+| Baloon | **BUOYANCY** slider control:<br>Controls the baloon buoyancy. Positive values only.<br>**STRING LENGTH** slider control:<br>Controls the string length. Positive values only. |
 | Ballast | **MASS** slider control:<br>Controls the ballast mass. Positive values only. |
 | Camera  | **DISTANCE** slider control:<br>Controls the camera distance. Positive values only. <br> **HEIGHT** slider control:<br>Controls the camera pitch angle. <br> **ROTATION** slider control:<br>Controls the camera yaw angle.|
