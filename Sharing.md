@@ -1,5 +1,5 @@
 **THIS IS TO CHANGE IN UPDATE v1.3.0:**
-All input axes will be shared with the machine. Stay tuned.
+All input axes will be shared with the machine.
 
 ***
 
