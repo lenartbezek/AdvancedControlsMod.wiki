@@ -1,6 +1,6 @@
 Chain Axis allows you to combine two axis inputs into a new axis. By combining multiple chain axes (chaining), you can create very complex inputs.
 
-Below is an example of combining a [Controller Axis](https://github.com/lench4991/AdvancedControlsMod/wiki/Controller-Axis) and [Standard Axis](https://github.com/lench4991/AdvancedControlsMod/wiki/Key-Axes) for plane pitch controls with trimming.
+Below is an example of combining a [Controller Axis](https://github.com/lench4991/AdvancedControlsMod/wiki/Controller-Axis) and [Key Axis](https://github.com/lench4991/AdvancedControlsMod/wiki/Key-Axes) for plane pitch controls with trimming.
 
 ![Example](http://i.imgur.com/pzCAnqk.jpg)
 
