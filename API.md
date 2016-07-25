@@ -33,7 +33,7 @@ Is associated controller connected. Always True if axis is not of controller typ
 * **_bool_ Saveable**  
 Is axis ready to be saved.
 * **_AxisStatus_ Status**  
-Current axis status. Only gives correct output if OK.
+Current axis status. Only gives correct output if OK.  
 AxisStatus enumerator:
     * OK = 0
     * NotFound = 1
