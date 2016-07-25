@@ -64,13 +64,14 @@ GUID of the associated controller.
 * **_float_ Process(float input)**  
 Returns axis value for given input.
 
-### StandardAxis and InertialAxis class
-Two key classes derived from the InputAxis.
+### KeyAxis class
+Key axis class derived from the InputAxis.
 
 * **_float_ Gravity**  
 * **_float_ Sensitivity**  
+* **_float_ Momentum**  
 * **_bool_ Snap**  
-* **_bool_ Invert**  
+* **_bool_ Raw**  
 * **_[Button](#button-interface)_ PositiveBind**  
 * **_[Button](#button-interface)_ NegativeBind**  
 
@@ -80,6 +81,7 @@ Custom Python axis class. Inherits from InputAxis.
 * **_string_ InitialisationCode**  
 * **_string_ UpdateCode**  
 * **_bool_ GlobalScope**  
+* **_HashSet<string>_ LinkedAxes**  
 
 ### ChainAxis class
 Chain axis class. Inherits from InputAxis.
