@@ -1,3 +1,7 @@
+**TO BE REVAMPED IN v1.3.0 UPDATE**
+
+***
+
 There are two available key (button) axes.
 
 * **Standard Axis**  
