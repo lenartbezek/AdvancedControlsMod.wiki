@@ -1,19 +1,23 @@
-**TO BE REVAMPED IN v1.3.0 UPDATE**
+Key axis is used to create analog input from one or two keys.
 
-***
+* **Sensitivity**  
+How fast the axis responds to the input.
 
-There are two available key (button) axes.
+* **Gravity**  
+How fast the axis returns to the center. If set to zero, it stays at it's current position.
 
-* **Standard Axis**  
-where pressing keys controls the value directly, and
-* **Inertial Axis**  
-where pressing keys controls the momentum of the value.
+* **Momentum**  
+How fast the axis value accelerates. The bigger the momentum, the slower it responds to the input force. At zero, it moves at a constant speed.
 
-Both have an identical editor window, but are separated because of their distinct mechanics.
+* **Raw**  
+If toggled on, the axis simply returns +1 or -1 without any interpolations.
 
-![Example](http://i.imgur.com/ebXSFpR.jpg)
+* **Snap**  
+If toggled on, the axis value will jump over the center when you press the opposite button.
 
-These axes can bind all controller and joystick buttons, including D-Pads. The bound buttons are specific to a device.
+![Example](http://i.imgur.com/2mRbLw8.jpg)
+
+This axis can bind all controller and joystick buttons, including D-Pads. The bound buttons are specific to a device.
 
 **Tips:**
 * Set the gravity slider to zero to use the axis as a slider that does not automatically return to center.
