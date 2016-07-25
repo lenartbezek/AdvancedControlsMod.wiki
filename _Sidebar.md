@@ -8,7 +8,7 @@ Concepts behind the mod design and machine sharing.
 Help regarding controller axis.
 
 [**Key axis**](https://github.com/lench4991/AdvancedControlsMod/wiki/Key-Axes)  
-Map keys, buttons and hats or D-pads to an analog input axis.
+Map keys, buttons and hats to an analog input axis.
 
 [**Mouse**](https://github.com/lench4991/AdvancedControlsMod/wiki/Mouse-axis)  
 Use mouse position as input.
