@@ -7,8 +7,11 @@ Concepts behind the mod design and machine sharing.
 [**Controller axis**](https://github.com/lench4991/AdvancedControlsMod/wiki/Controller-Axis)  
 Help regarding controller axis.
 
-[**Key axes**](https://github.com/lench4991/AdvancedControlsMod/wiki/Key-Axes)  
-Inertial and standard axes.
+[**Key axis**](https://github.com/lench4991/AdvancedControlsMod/wiki/Key-Axes)  
+Map keys, buttons and hats or D-pads to an analog input axis.
+
+[**Mouse**](https://github.com/lench4991/AdvancedControlsMod/wiki/Mouse-axis)  
+Use mouse position as input.
 
 [**Chain axis**](https://github.com/lench4991/AdvancedControlsMod/wiki/Chain-Axis)  
 Chaining axes for complex input configurations.
