@@ -1,6 +1,6 @@
 All bound controls and axes are saved to the machine file. This includes chained axes or axes referenced by custom axis initialization code.
 
-When somebody opens your machine, all controller references will be resolved to the user's controller. Because of this, the user might end up with different axes. To avoid this, make sure your controller has proper mappings (more info on the forum post).
+When somebody opens your machine, all controller references will be resolved to the user's controller. Because of this, the user might end up with different axes. To avoid this, make sure your controller has proper mappings. You can correct it [here](http://goo.gl/forms/xoFDYdI4exNNWGVt2).
 
 When the user opens a machine, all used axes will be checked for their status. If there is an issue, the mod will automatically open the overview window and prompt you to fix the issues by clicking on the edit button. This happens e.g. if you have no device connected or missing libraries.
 
