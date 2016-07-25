@@ -16,6 +16,8 @@ Another example that takes the value of an existing axis and returns it's absolu
 
 ![API example](http://i.imgur.com/jtn2dil.jpg)
 
+If you intend to share a machine with custom axis that uses the ACM API to read input from other axes, make sure to retrieve axis reference in initialization code like shown above. That way the mod can recognize the referenced axis and include it in machine file.
+
 **Tips:**  
 * You can access blocks with [`Besiege.GetBlock(...)`](https://github.com/lench4991/LenchScripterMod/wiki/Functions#blocks) and use them to automate your tasks, for example to automatically extend or retract landing gear when at a certain altitude.
 * Use [`UnityEngine.Input`](https://docs.unity3d.com/ScriptReference/Input.html) to listen for key presses. For example:  
