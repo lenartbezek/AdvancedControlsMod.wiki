@@ -32,6 +32,17 @@ Processed axis output value.
 Is associated controller connected. Always True if axis is not of controller type.
 * **_bool_ Saveable**  
 Is axis ready to be saved.
+* **_AxisStatus_ Status**  
+Current axis status. Only gives correct output if OK.
+AxisStatus enumerator:
+    * OK = 0
+    * NotFound = 1
+    * Unavailable = 2
+    * Disconnected = 3
+    * NotRunning = 4
+    * Error = 5
+    * NoLink = 6
+
 * **_AxisType_ Type**  
 Type of the axis.  
 AxisType enumerator:
