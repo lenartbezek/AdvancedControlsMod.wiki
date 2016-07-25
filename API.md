@@ -36,10 +36,10 @@ Is axis ready to be saved.
 Type of the axis.  
 AxisType enumerator:
     * Controller = 1
-    * Inertial = 2
-    * Standard = 3
     * Custom = 4
     * Chain = 5
+    * Mouse = 6
+    * Key = 7
 
     ```python
     axis = AdvancedControls.GetAxis("example controller axis")
@@ -74,6 +74,11 @@ Key axis class derived from the InputAxis.
 * **_bool_ Raw**  
 * **_[Button](#button-interface)_ PositiveBind**  
 * **_[Button](#button-interface)_ NegativeBind**  
+
+### MouseAxis class
+* **_int_ Axis**
+* **_float_ Center**  
+* **_float_ Range** 
 
 ### CustomAxis class
 Custom Python axis class. Inherits from InputAxis.
