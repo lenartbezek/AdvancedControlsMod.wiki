@@ -1,5 +1,12 @@
 Key axis is used to create analog input from one or two keys.
 
+1. To bind a button, point on the grey/red region and press the desired key, button or hat.  
+2. To unbind it, point on the bind and pres **BACKSPACE**.
+
+
+***
+
+
 * **Sensitivity**  
 How fast the axis responds to the input.
 
