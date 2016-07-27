@@ -1,10 +1,35 @@
 Welcome to the Advanced Controls Mod wiki!
 
-### Documentation:
-* [API](https://github.com/lench4991/AdvancedControlsMod/wiki/API)
-* [Sharing concepts](https://github.com/lench4991/AdvancedControlsMod/wiki/Sharing)
-* [Controller axis](https://github.com/lench4991/AdvancedControlsMod/wiki/Controller-Axis)
-* [Key axes](https://github.com/lench4991/AdvancedControlsMod/wiki/Key-Axes)
-* [Chain axis](https://github.com/lench4991/AdvancedControlsMod/wiki/Chain-Axis)
-* [Custom axis](https://github.com/lench4991/AdvancedControlsMod/wiki/Custom-Axis)
-* [Console commands](https://github.com/lench4991/AdvancedControlsMod/wiki/Console-commands)
+##Documentation:
+* [**API**](https://github.com/lench4991/AdvancedControlsMod/wiki/API)  
+API exposed to Python scripts, custom axes and other mods.
+
+* [**Sharing**](https://github.com/lench4991/AdvancedControlsMod/wiki/Sharing)  
+Concepts behind the mod design and machine sharing.
+
+* [**Controller axis**](https://github.com/lench4991/AdvancedControlsMod/wiki/Controller-Axis)  
+Help regarding controller axis.
+
+* [**Key axis**](https://github.com/lench4991/AdvancedControlsMod/wiki/Key-Axes)  
+Map keys, buttons and hats to an analog input axis.
+
+* [**Mouse**](https://github.com/lench4991/AdvancedControlsMod/wiki/Mouse-axis)  
+Use mouse position as input.
+
+* [**Chain axis**](https://github.com/lench4991/AdvancedControlsMod/wiki/Chain-Axis)  
+Chaining axes for complex input configurations.
+
+* [**Custom axis**](https://github.com/lench4991/AdvancedControlsMod/wiki/Custom-Axis)  
+Custom axes for everything else.
+
+* [**Controls**](https://github.com/lench4991/AdvancedControlsMod/wiki/Controls)  
+Full analog control list.
+
+* [**Console commands**](https://github.com/lench4991/AdvancedControlsMod/wiki/Console-commands)  
+Mod configuration console commands.
+
+***
+
+Latest release
+
+ [![GitHub release](https://img.shields.io/badge/download-v1.3.0-green.svg)](https://github.com/lench4991/AdvancedControlsMod/releases/latest)
