@@ -18,6 +18,8 @@ Returns reference to an axis with given name. Returns None if such axis is not f
 
         axis = AdvancedControls.GetAxis("some axis")
         print axis.OutputValue
+**Important note:**  
+This is the preferred method of axis reference retrieval in [Custom Axis](https://github.com/lench4991/AdvancedControlsMod/wiki/Custom-Axis) code. By calling this function in initialization code, the mod recognizes which axes are linked and includes them in machine file for sharing.
 
 ### InputAxis class
 Base axis class.
