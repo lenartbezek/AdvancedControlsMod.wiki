@@ -6,7 +6,7 @@ This axis requires full installation of [Lench Scripter Mod](http://forum.spider
 
 * **Update code** is run on every frame while the axis code is running. It must return a numeric value. In here, you should implement the axis logic.
 
-* **Global scope** toggle determines whether the axis code will be run in global or local scope. In local scope, every axis has it's own variables, but you can still access other axes through the [AdvancedControls API](https://github.com/lench4991/AdvancedControlsMod/wiki/API). In global scope, all defined variables are shared with other global axes and the Python script, if you happen to be running one with Lench Scripter Mod.
+* **Global scope** toggle determines whether the axis code will be run in global or local scope. In local scope, every axis has it's own variables, but you can still access other axes through the [AdvancedControls API](https://github.com/lench4991/AdvancedControlsMod/wiki/API). In global scope, all defined variables are shared with other global axes.
 
 The default example uses Sine function of time to calculate and return the axis value.
 
