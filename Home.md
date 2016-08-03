@@ -27,9 +27,3 @@ Full analog control list.
 
 * [**Console commands**](https://github.com/lench4991/AdvancedControlsMod/wiki/Console-commands)  
 Mod configuration console commands.
-
-***
-
-Latest release
-
- [![GitHub release](https://img.shields.io/badge/download-v1.3.0-green.svg)](https://github.com/lench4991/AdvancedControlsMod/releases/latest)
