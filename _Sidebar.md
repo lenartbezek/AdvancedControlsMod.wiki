@@ -35,4 +35,4 @@ Fueled by coffee
 
 Latest release
 
- [![GitHub release](https://img.shields.io/badge/download-v1.3.0-green.svg)](https://github.com/lench4991/AdvancedControlsMod/releases/latest)
+ [![GitHub release](https://img.shields.io/badge/download-v1.4.1-green.svg)](https://github.com/lench4991/AdvancedControlsMod/releases/latest)
